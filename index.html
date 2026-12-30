@@ -3942,7 +3942,7 @@ with these exceptions:
           the Mastering Display Color Volume (mDCV) used at the point of content creation,
           as specified in [[SMPTE-ST-2086]]. The mDCV chunk provides informative static metadata which
           allows a target (consumer) display to potentially optimize its tone mapping decisions
-          on a comparison of its inherent capabilities versus the original mastering display's capabilites.</p>
+          on a comparison of its inherent capabilities versus the original mastering display's capabilities.</p>
 
           <p>mDCV is typically used with the <a>PQ</a> [[ITU-R-BT.2100]] transfer function
           and additional <a href="#cLLI-chunk">cLLI</a> metadata and is commonly then called 
@@ -4830,7 +4830,7 @@ with these exceptions:
 
           <p>For embedding into PNG, 
             <a href="https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html#_embedding_manifests_into_png">section A.3.2. of the Content Credentials specification</a>
-            defined <span class="chunk">caBX</span> which is a private, ancilliary, not safe to copy chunk.
+            defined <span class="chunk">caBX</span> which is a private, ancillary, not safe to copy chunk.
             As this is now in widespread use, the identical chunk name
             is standardized in this specification.
           </p>
@@ -7862,7 +7862,7 @@ will need to be replaced by copies of lines 17-23, but processing background ins
       <li>Clarified which bytes are filtered, especially for 16-bits per component images. Added diagrams. (<a href="https://github.com/w3c/png/issues/543">Issue 543</a>)</li>
       <li>Added the 'caBX' chunk for Content Credentials (<a href="https://github.com/w3c/png/issues/542">Issue 542</a>)</li>
       <li>Corrected a typo in an 'mDCV' example</li>
-      <li>Updated 'cHRM' chromaticities to use PNG four-byte signed integers, to enble ultra-wide gamut color spaces. Previously, negative values were not representable.
+      <li>Updated 'cHRM' chromaticities to use PNG four-byte signed integers, to enable ultra-wide gamut color spaces. Previously, negative values were not representable.
       (<a href="https://github.com/w3c/png/issues/527">Issue 527</a>)
       </li>
     </ul>
